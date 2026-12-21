@@ -1,0 +1,941 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>人像摄影官网网站_人像摄影作品集与拍摄预约_人像摄影技巧与工作室</title>
+<meta name="description" content="人像摄影官网网站，提供人像摄影作品集、肖像拍摄预约、人像摄影技巧解析与工作室服务，覆盖个人写真、情侣肖像与企业形象拍摄。">
+<meta name="keywords" content="人像摄影官网网站,人像摄影,人像摄影作品集,人像摄影预约">
+<meta name="author" content="光影纪人像摄影">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="人像摄影官网网站_人像摄影作品集与拍摄预约_人像摄影技巧与工作室">
+<meta property="og:description" content="人像摄影官网网站，提供人像摄影作品集、肖像拍摄预约、人像摄影技巧解析与工作室服务。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --primary:#1f4e79;
+  --primary-deep:#153754;
+  --accent:#d98324;
+  --accent-soft:#f3d9b6;
+  --ink:#1b2430;
+  --ink-soft:#4a5768;
+  --line:#dbe3ec;
+  --bg:#f5f8fb;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(21,55,84,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;font-size:16px}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--primary);text-decoration:none}
+a:hover{color:var(--accent)}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wrap{width:92%;max-width:1200px;margin:0 auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.18rem;letter-spacing:.02em;color:var(--primary)}
+.logo .mark{
+  width:2.2rem;height:2.2rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--primary),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:700;
+}
+.nav-toggle{
+  display:none;background:var(--primary);color:#fff;border:none;
+  border-radius:10px;padding:.5rem .8rem;font-size:.95rem;
+}
+.main-nav ul{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0}
+.main-nav a{font-weight:600;font-size:.95rem;color:var(--ink-soft);padding:.3rem 0;position:relative}
+.main-nav a::after{
+  content:"";position:absolute;left:0;bottom:-4px;width:0;height:2px;
+  background:var(--accent);transition:width .25s ease;
+}
+.main-nav a:hover::after,.main-nav a.active::after{width:100%}
+.nav-cta{
+  background:var(--accent);color:#fff;border:none;border-radius:999px;
+  padding:.55rem 1.15rem;font-weight:700;font-size:.92rem;
+  transition:transform .2s ease,box-shadow .2s ease;
+}
+.nav-cta:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(217,131,36,.35)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    linear-gradient(115deg,rgba(21,55,84,.92),rgba(31,78,121,.78) 55%,rgba(217,131,36,.55)),
+    url("https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+  color:#fff;padding:5rem 0 4.5rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center}
+.hero h1{font-size:2.6rem;line-height:1.25;margin:0 0 1rem;letter-spacing:.01em}
+.hero h1 span{color:var(--accent-soft)}
+.hero p{font-size:1.02rem;color:rgba(255,255,255,.92);margin:0 0 1.6rem;max-width:46ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.9rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  border-radius:999px;padding:.8rem 1.6rem;font-weight:700;font-size:.96rem;
+  border:2px solid transparent;transition:all .22s ease;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#bf6f1c;color:#fff;transform:translateY(-2px)}
+.btn-ghost{border-color:rgba(255,255,255,.7);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff}
+.hero-figure{
+  border-radius:var(--radius);overflow:hidden;box-shadow:0 24px 50px rgba(0,0,0,.35);
+  transform:rotate(1.5deg);
+}
+.hero-figure img{aspect-ratio:4/5;object-fit:cover;width:100%}
+.hero-stats{display:flex;gap:2rem;margin-top:2rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.7rem;color:var(--accent-soft);line-height:1.2}
+.hero-stats div span{font-size:.85rem;color:rgba(255,255,255,.8)}
+
+/* section base */
+section{padding:4.2rem 0}
+.section-head{max-width:70ch;margin-bottom:2.2rem}
+.eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:.16em;
+  color:var(--accent);text-transform:uppercase;margin-bottom:.5rem;
+}
+h2{font-size:1.85rem;line-height:1.35;margin:0 0 .8rem;color:var(--primary-deep)}
+h3{font-size:1.15rem;margin:0 0 .5rem;color:var(--primary-deep)}
+p{margin:0 0 1rem;color:var(--ink-soft)}
+.section-alt{background:#fff;border-block:1px solid var(--line)}
+
+/* intro cards */
+.intro-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.intro-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.6rem;box-shadow:var(--shadow);transition:transform .25s ease,box-shadow .25s ease;
+}
+.intro-card:hover{transform:translateY(-6px);box-shadow:0 18px 38px rgba(21,55,84,.16)}
+.intro-card .ico{
+  width:2.8rem;height:2.8rem;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--primary),#2f6fa8);color:#fff;font-weight:800;margin-bottom:.9rem;
+}
+
+/* filter + gallery */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+.filter-bar label{font-weight:700;font-size:.9rem;color:var(--primary-deep)}
+.chip{
+  border:1.5px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.42rem 1rem;font-size:.88rem;font-weight:600;
+  transition:all .2s ease;
+}
+.chip:hover{border-color:var(--accent);color:var(--accent)}
+.chip[aria-pressed="true"]{background:var(--primary);border-color:var(--primary);color:#fff}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.gallery figure{
+  margin:0;background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);box-shadow:0 6px 18px rgba(21,55,84,.07);
+  display:flex;flex-direction:column;
+  transition:transform .28s ease,box-shadow .28s ease;
+}
+.gallery figure:hover{transform:translateY(-7px);box-shadow:0 20px 40px rgba(21,55,84,.16)}
+.gallery img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.gallery figcaption{padding:1rem 1.1rem 1.2rem}
+.gallery .tag{
+  display:inline-block;font-size:.72rem;font-weight:800;color:var(--accent);
+  background:var(--accent-soft);border-radius:999px;padding:.12rem .6rem;margin-bottom:.45rem;
+}
+.gallery h3{font-size:1.02rem}
+.gallery p{font-size:.88rem;margin:0}
+.gallery .meta{font-size:.78rem;color:#8494a8;margin-top:.5rem}
+.like-btn{
+  margin-top:.7rem;border:1.5px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.3rem .9rem;font-size:.82rem;font-weight:700;
+  display:inline-flex;align-items:center;gap:.35rem;transition:all .2s ease;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn[aria-pressed="true"]{background:#fdece9;border-color:#e05a3a;color:#c8452a}
+.hidden{display:none !important}
+.empty-note{grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:2rem;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* packages */
+.pkg-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.pkg{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.7rem;
+  display:flex;flex-direction:column;box-shadow:var(--shadow);position:relative;
+  transition:transform .25s ease,border-color .25s ease;
+}
+.pkg:hover{transform:translateY(-6px);border-color:var(--accent)}
+.pkg.featured{border:2px solid var(--primary)}
+.pkg .badge{
+  position:absolute;top:-.7rem;right:1.3rem;background:var(--primary);color:#fff;
+  font-size:.72rem;font-weight:800;border-radius:999px;padding:.2rem .75rem;letter-spacing:.05em;
+}
+.pkg .price{font-size:1.9rem;font-weight:800;color:var(--primary);line-height:1.2}
+.pkg .price small{font-size:.85rem;font-weight:600;color:var(--ink-soft)}
+.pkg ul{list-style:none;padding:0;margin:1.1rem 0 1.5rem;display:grid;gap:.55rem}
+.pkg li{font-size:.9rem;color:var(--ink-soft);padding-left:1.4rem;position:relative}
+.pkg li::before{content:"✓";position:absolute;left:0;color:var(--accent);font-weight:800}
+.pkg .btn{width:100%;margin-top:auto}
+.ghost-primary{border-color:var(--primary);color:var(--primary);background:#fff}
+.ghost-primary:hover{background:var(--primary);color:#fff}
+
+/* process */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:step}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+  position:relative;counter-increment:step;
+}
+.step::before{
+  content:counter(step,decimal-leading-zero);font-size:1.6rem;font-weight:800;
+  color:var(--accent-soft);display:block;margin-bottom:.4rem;line-height:1;
+}
+.step p{font-size:.88rem;margin:0}
+
+/* articles */
+.article-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.article-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.6rem;display:flex;flex-direction:column;gap:.6rem;
+  transition:box-shadow .25s ease,transform .25s ease;
+}
+.article-card:hover{transform:translateY(-5px);box-shadow:0 18px 34px rgba(21,55,84,.14)}
+.article-card .date{font-size:.78rem;color:#8494a8;font-weight:700;letter-spacing:.04em}
+.article-card h3{font-size:1.08rem}
+.article-card p{font-size:.9rem;margin:0}
+.card-actions{display:flex;gap:.6rem;margin-top:.6rem;flex-wrap:wrap}
+.mini-btn{
+  border:1.5px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.32rem .85rem;font-size:.8rem;font-weight:700;transition:all .2s ease;
+}
+.mini-btn:hover{border-color:var(--accent);color:var(--accent)}
+.mini-btn.saved{background:#eaf3fb;border-color:var(--primary);color:var(--primary)}
+
+/* studio info */
+.info-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.info-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.info-figure img{aspect-ratio:16/11;object-fit:cover;width:100%}
+.info-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.7rem}
+.info-list li{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--accent);
+  border-radius:12px;padding:.8rem 1rem;font-size:.9rem;color:var(--ink-soft);
+}
+.info-list strong{color:var(--primary-deep)}
+
+/* faq */
+.faq-list{display:grid;gap:.8rem;max-width:900px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:none;padding:1rem 1.2rem;
+  font-weight:700;font-size:.98rem;color:var(--primary-deep);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q .plus{color:var(--accent);font-size:1.3rem;font-weight:800;transition:transform .25s ease;line-height:1}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .32s ease;
+  padding:0 1.2rem;
+}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1rem}
+.faq-a p{font-size:.9rem;margin:0}
+
+/* newsletter */
+.newsletter{
+  background:linear-gradient(120deg,var(--primary-deep),var(--primary) 60%,#2f6fa8);
+  color:#fff;border-radius:22px;padding:2.6rem;display:grid;
+  grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;
+  box-shadow:0 22px 48px rgba(21,55,84,.28);
+}
+.newsletter h2{color:#fff;font-size:1.6rem}
+.newsletter p{color:rgba(255,255,255,.88)}
+.subscribe{display:flex;gap:.6rem;flex-wrap:wrap}
+.subscribe input{
+  flex:1 1 200px;border-radius:999px;border:1px solid rgba(255,255,255,.5);
+  background:rgba(255,255,255,.12);color:#fff;padding:.75rem 1.1rem;font-size:.92rem;
+}
+.subscribe input::placeholder{color:rgba(255,255,255,.7)}
+.subscribe input:focus{outline:none;border-color:var(--accent-soft);background:rgba(255,255,255,.2)}
+.form-msg{font-size:.85rem;color:var(--accent-soft);min-height:1.2em;margin-top:.6rem}
+
+/* footer */
+.site-footer{background:#12283a;color:#c9d6e3;padding:3.2rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem;letter-spacing:.04em}
+.site-footer p,.site-footer li{font-size:.86rem;color:#a8bccd}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+.site-footer a{color:#a8bccd}
+.site-footer a:hover{color:var(--accent-soft)}
+.copyright{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2.2rem;padding-top:1.2rem;
+  font-size:.8rem;color:#8ba2b6;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:var(--primary-deep);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;font-weight:600;opacity:0;pointer-events:none;transition:all .3s ease;z-index:99;
+  box-shadow:0 12px 28px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--primary);color:#fff;border:none;font-size:1.1rem;font-weight:800;
+  display:grid;place-items:center;opacity:0;pointer-events:none;transition:all .28s ease;z-index:60;
+  box-shadow:0 10px 24px rgba(21,55,84,.35);
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--accent);transform:translateY(-3px)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-figure{transform:none;max-width:420px}
+  .hero h1{font-size:2.2rem}
+  .gallery,.intro-grid,.pkg-grid{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .newsletter{grid-template-columns:1fr;padding:2rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  html{font-size:15.5px}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+    box-shadow:0 14px 28px rgba(21,55,84,.12);
+  }
+  .main-nav.open{max-height:420px}
+  .main-nav ul{flex-direction:column;gap:0;padding:.6rem 5%}
+  .main-nav li{border-bottom:1px solid var(--line)}
+  .main-nav li:last-child{border-bottom:none}
+  .main-nav a{display:block;padding:.85rem 0;font-size:1rem}
+  .nav-cta{display:none}
+  .header-inner{position:relative}
+  section{padding:3rem 0}
+  h2{font-size:1.55rem}
+  .hero{padding:3.4rem 0 3rem}
+  .hero h1{font-size:1.85rem}
+  .hero-stats{gap:1.4rem}
+  .gallery,.intro-grid,.pkg-grid,.article-grid,.info-grid,.steps{grid-template-columns:1fr}
+  .newsletter{padding:1.6rem}
+  .footer-grid{grid-template-columns:1fr;gap:1.5rem}
+  .copyright{flex-direction:column}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"人像摄影官网网站",
+      "alternateName":"光影纪人像摄影",
+      "url":"https://www.portrait-photography.example/",
+      "description":"人像摄影官网网站，提供人像摄影作品集、肖像拍摄预约、人像摄影技巧解析与工作室服务。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"LocalBusiness",
+      "name":"光影纪人像摄影工作室",
+      "image":"https://images.unsplash.com/photo-1554048612-b6a482bc67e5?auto=format&fit=crop&w=1200&q=70",
+      "telephone":"+86-21-5888-0147",
+      "address":{
+        "@type":"PostalAddress",
+        "addressLocality":"上海市",
+        "addressRegion":"静安区",
+        "streetAddress":"延平路 128 号创意园 3 号楼 2 层",
+        "postalCode":"200042",
+        "addressCountry":"CN"
+      },
+      "priceRange":"¥680-¥6800",
+      "openingHours":"Mo-Su 09:00-20:00",
+      "description":"专注人像摄影的自然光棚拍与城市外景拍摄，提供个人写真、情侣肖像、家庭合影与企业形象照服务。"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"人像摄影拍摄需要提前多久预约？",
+          "acceptedAnswer":{"@type":"Answer","text":"常规档期建议提前两周预约，节假日与毕业季建议提前一个月。拍摄日可提供 2 小时精修加急服务。"}
+        },
+        {
+          "@type":"Question",
+          "name":"没有拍摄经验需要提前练习表情吗？",
+          "acceptedAnswer":{"@type":"Answer","text":"不需要刻意练习。摄影师会在拍摄前进行 10 分钟引导说明，配合自然的动作口令与现场回看，大多数客人在第二组镜头后就进入状态。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="人像摄影官网网站首页">
+      <span class="mark" aria-hidden="true">影</span>
+      <span>人像摄影官网网站</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">导航 ☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#works" class="nav-link">作品集</a></li>
+        <li><a href="#packages" class="nav-link">拍摄套餐</a></li>
+        <li><a href="#process" class="nav-link">拍摄流程</a></li>
+        <li><a href="#journal" class="nav-link">人像专栏</a></li>
+        <li><a href="#studio" class="nav-link">工作室</a></li>
+        <li><a href="#faq" class="nav-link">常见问题</a></li>
+      </ul>
+    </nav>
+    <a class="nav-cta" href="#packages">预约拍摄</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">Portrait Photography Studio · 自然光人像</p>
+        <h1 id="hero-title">以光为笔，把人像摄影里的<span>真实感</span>留下来</h1>
+        <p>这里是人像摄影官网网站。我们专注于自然人像摄影，从事人像摄影十年间完成了超过 4200 组肖像拍摄。无论是个人写真、情侣肖像、家庭合影，还是企业形象照，我们都用克制的光线和安静的引导，记录属于你的表情。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">查看人像摄影作品集</a>
+          <a class="btn btn-ghost" href="#packages">查看拍摄套餐</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>4200+</strong><span>组人像摄影作品</span></div>
+          <div><strong>10 年</strong><span>人像摄影从业经验</span></div>
+          <div><strong>4.9 / 5</strong><span>客户综合评分</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=900&q=70" alt="自然光下的人物肖像，柔和的窗光在人像摄影中塑造面部层次" width="900" height="1125" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Why Us</p>
+        <h2 id="about-title">我们如何理解人像摄影</h2>
+        <p>人像摄影的核心不是把皮肤磨得光滑，而是让人物在镜头前放松下来。我们把每一次拍摄拆解为光线、造型、引导与后期四个环节，让人像摄影作品在多年之后依然耐看。</p>
+      </div>
+      <div class="intro-grid">
+        <article class="intro-card">
+          <div class="ico" aria-hidden="true">光</div>
+          <h3>自然光优先</h3>
+          <p>棚内以大面积柔光箱与漫反射布光，外景追随清晨与傍晚的低角度日光。人像摄影中，光线决定了皮肤的过渡与情绪的温度，我们坚持用最少的灯位还原最真实的质感。</p>
+        </article>
+        <article class="intro-card">
+          <div class="ico" aria-hidden="true">引</div>
+          <h3>引导而非摆拍</h3>
+          <p>摄影师用动作口令和少量对话替代僵硬姿势。拍摄中每 15 分钟回看一次照片，确认人像摄影的节奏与人物状态，避免出现客户全程不知道自己在拍什么的尴尬。</p>
+        </article>
+        <article class="intro-card">
+          <div class="ico" aria-hidden="true">修</div>
+          <h3>克制的后期</h3>
+          <p>保留皮肤纹理与真实骨相，仅修正痘印、杂发与临时瑕疵。人像摄影后期不是重画一张脸，而是让肤色还原到肉眼在自然光下看到的样子。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="works" class="section-alt" aria-labelledby="works-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Portfolio</p>
+        <h2 id="works-title">人像摄影作品集</h2>
+        <p>以下作品均出自我们的常规档期，可点击分类标签快速筛选题材。每个人像摄影专题都附有拍摄思路与光线说明，方便你判断风格是否匹配。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="作品集分类筛选">
+        <label for="filterGroup">按题材筛选：</label>
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="portrait" aria-pressed="false">个人写真</button>
+        <button class="chip" data-filter="couple" aria-pressed="false">情侣肖像</button>
+        <button class="chip" data-filter="family" aria-pressed="false">家庭合影</button>
+        <button class="chip" data-filter="business" aria-pressed="false">企业形象</button>
+        <button class="chip" data-filter="outdoor" aria-pressed="false">城市外景</button>
+      </div>
+
+      <div class="gallery" id="gallery">
+        <figure data-cat="portrait">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=800&q=70" alt="窗边个人写真，人像摄影作品中的侧脸轮廓与柔和轮廓光" width="800" height="600" loading="lazy">
+          <figcaption>
+            <span class="tag">个人写真</span>
+            <h3>窗边的三十分钟</h3>
+            <p>下午三点的西向窗光，用白色纱帘做柔化，人物只需靠在窗台，人像摄影的关注点回到眼神与呼吸。</p>
+            <p class="meta">自然光棚拍 · 45 张交付 · 精修 12 张</p>
+            <button class="like-btn" data-like="14" aria-pressed="false">♡ 喜欢 <span class="num">14</span></button>
+          </figcaption>
+        </figure>
+
+        <figure data-cat="couple">
+          <img src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=800&q=70" alt="情侣肖像人像摄影，两人在街角自然互动捕捉的瞬间" width="800" height="600" loading="lazy">
+          <figcaption>
+            <span class="tag">情侣肖像</span>
+            <h3>街角的对话</h3>
+            <p>不使用固定站位，让人物边走边聊，人像摄影在林荫与斑驳光影中捕捉回头的那一秒。</p>
+            <p class="meta">城市外景 · 60 张交付 · 精修 15 张</p>
+            <button class="like-btn" data-like="21" aria-pressed="false">♡ 喜欢 <span class="num">21</span></button>
+          </figcaption>
+        </figure>
+
+        <figure data-cat="family">
+          <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=800&q=70" alt="三口之家合影人像摄影，室内自然光下的家庭肖像" width="800" height="600" loading="lazy">
+          <figcaption>
+            <span class="tag">家庭合影</span>
+            <h3>客厅里的星期天</h3>
+            <p>把拍摄搬进真实的家，孩子不必配合镜头，人像摄影只需等待他们自然笑出来的瞬间。</p>
+            <p class="meta">上门拍摄 · 80 张交付 · 精修 20 张</p>
+            <button class="like-btn" data-like="18" aria-pressed="false">♡ 喜欢 <span class="num">18</span></button>
+          </figcaption>
+        </figure>
+
+        <figure data-cat="business">
+          <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=800&q=70" alt="企业形象照人像摄影，职场人物在纯色背景前的专业肖像" width="800" height="600" loading="lazy">
+          <figcaption>
+            <span class="tag">企业形象</span>
+            <h3>干净的一张名片</h3>
+            <p>统一布光与背景色，为团队提供一致视觉。人像摄影在商务场景中追求可信感与亲和力的平衡。</p>
+            <p class="meta">团队拍摄 · 每人 5 张交付 · 精修 3 张</p>
+            <button class="like-btn" data-like="9" aria-pressed="false">♡ 喜欢 <span class="num">9</span></button>
+          </figcaption>
+        </figure>
+
+        <figure data-cat="outdoor">
+          <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=800&q=70" alt="城市外景人像摄影，傍晚逆光下人物的发丝与建筑轮廓" width="800" height="600" loading="lazy">
+          <figcaption>
+            <span class="tag">城市外景</span>
+            <h3>天台上的晚风</h3>
+            <p>日落前四十分钟的逆光，人像摄影在发丝边缘留下金色轮廓，城市天际线作为安静的背景。</p>
+            <p class="meta">外景跟拍 · 70 张交付 · 精修 16 张</p>
+            <button class="like-btn" data-like="26" aria-pressed="false">♡ 喜欢 <span class="num">26</span></button>
+          </figcaption>
+        </figure>
+
+        <figure data-cat="portrait">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=800&q=70" alt="男性个人写真人像摄影，深色背景中的硬侧光肖像" width="800" height="600" loading="lazy">
+          <figcaption>
+            <span class="tag">个人写真</span>
+            <h3>深色里的轮廓</h3>
+            <p>单灯加黑旗塑形，人像摄影在暗背景中用一条高光勾出鼻梁与下颌，情绪更沉稳克制。</p>
+            <p class="meta">棚拍 · 40 张交付 · 精修 10 张</p>
+            <button class="like-btn" data-like="12" aria-pressed="false">♡ 喜欢 <span class="num">12</span></button>
+          </figcaption>
+        </figure>
+
+        <p class="empty-note hidden" id="emptyNote">该分类下暂无作品，请切换其他题材查看人像摄影作品集。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="packages" aria-labelledby="packages-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Packages</p>
+        <h2 id="packages-title">拍摄套餐与档期</h2>
+        <p>套餐价格为工作室通行价，含妆造、拍摄与后期。若需增加精修张数或外景车程，可按上方套餐说明叠加，人像摄影预约以支付定金确认档期。</p>
+      </div>
+      <div class="pkg-grid">
+        <article class="pkg">
+          <h3>轻写真套餐</h3>
+          <p class="price">¥680 <small>起 / 人</small></p>
+          <ul>
+            <li>棚内拍摄 60 分钟</li>
+            <li>1 套妆造与服装建议</li>
+            <li>交付 30 张精调照片</li>
+            <li>人像摄影精修 6 张</li>
+            <li>适合初次尝试肖像拍摄</li>
+          </ul>
+          <a class="btn ghost-primary" href="#subscribe">咨询档期</a>
+        </article>
+        <article class="pkg featured">
+          <span class="badge">人气之选</span>
+          <h3>城市外景套餐</h3>
+          <p class="price">¥1680 <small>起 / 人</small></p>
+          <ul>
+            <li>外景跟拍 120 分钟</li>
+            <li>2 套妆造与造型</li>
+            <li>交付 60 张精调照片</li>
+            <li>人像摄影精修 15 张</li>
+            <li>含市内交通与路线规划</li>
+          </ul>
+          <a class="btn btn-primary" href="#subscribe">咨询档期</a>
+        </article>
+        <article class="pkg">
+          <h3>团队形象套餐</h3>
+          <p class="price">¥3800 <small>起 / 团队</small></p>
+          <ul>
+            <li>统一背景与布光方案</li>
+            <li>最多 8 人团队拍摄</li>
+            <li>每人 5 张精调照片</li>
+            <li>人像摄影精修 每人 3 张</li>
+            <li>可用于官网与社交平台</li>
+          </ul>
+          <a class="btn ghost-primary" href="#subscribe">咨询档期</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="process" class="section-alt" aria-labelledby="process-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Workflow</p>
+        <h2 id="process-title">一次人像摄影的四个步骤</h2>
+        <p>从沟通到交付，我们把流程拆得足够清楚，让你在拍摄当天只需要专注于自己。人像摄影的体验同样重要，我们希望它是一次轻松的相处。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>沟通与风格确认</h3>
+          <p>通过线上沟通了解你的使用场景、肤色与偏好，提供三组参考样片，确认人像摄影的方向与服装搭配建议。</p>
+        </article>
+        <article class="step">
+          <h3>妆造与现场准备</h3>
+          <p>拍摄当天完成基础妆造，现场介绍布光与镜头安排，用五分钟的试拍让你先适应相机的存在，减轻紧张感。</p>
+        </article>
+        <article class="step">
+          <h3>正式拍摄与实时回看</h3>
+          <p>按风格分区域拍摄，每段结束回看照片，及时调整姿态、抱臂方式与眼神方向，确保人像摄影输出稳定。</p>
+        </article>
+        <article class="step">
+          <h3>选片与精修交付</h3>
+          <p>精调照片在 48 小时内上传选片平台，精修 5 个工作日内交付，支持两轮微调，并提供多种尺寸的成片下载。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="journal" aria-labelledby="journal-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Journal</p>
+        <h2 id="journal-title">人像摄影专栏</h2>
+        <p>这里记录我们对人像摄影的理解与最新动态，包括技法解析、器材观察与客户拍摄背后的故事，供你在预约前做功课。</p>
+      </div>
+      <div class="article-grid">
+        <article class="article-card" data-article>
+          <span class="date">2026 年 11 月 28 日</span>
+          <h3>人像摄影中，为什么侧光比正面光更耐看</h3>
+          <p>正面平光会把面部结构压平，侧向 45 度的主光则能在鼻侧形成自然阴影，让人脸有清晰的三维过渡。我们在一组同场景对比中，用同一模特、同一镜头记录两种布光，成片差异在面部体积感上最为明显。这也是我们人像摄影棚默认主光角度的原因。</p>
+          <div class="card-actions">
+            <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn copy-btn" data-copy="https://www.portrait-photography.example/#journal">复制链接</button>
+          </div>
+        </article>
+        <article class="article-card" data-article>
+          <span class="date">2026 年 11 月 15 日</span>
+          <h3>外景人像摄影的时间表：日出后与日落前的 40 分钟</h3>
+          <p>我们为外景人像摄影整理了一份城市光线时刻表。日落后 40 分钟内的天空亮度与色温变化最快，人物面部可以用一块白色反光板补足。结合上海不同街区的朝向，我们标出了 12 个适合人像摄影的时段与机位，避免正午顶光带来的眼下阴影。</p>
+          <div class="card-actions">
+            <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn copy-btn" data-copy="https://www.portrait-photography.example/#journal">复制链接</button>
+          </div>
+        </article>
+        <article class="article-card" data-article>
+          <span class="date">2026 年 10 月 30 日</span>
+          <h3>被拍摄者最常见的三个紧张点，以及我们的回答</h3>
+          <p>很多人在人像摄影开始前会担心不会笑、不会找角度、腿显得短。我们通常会先解释镜头焦段与站位的对应关系，再通过聊天让对方忘记相机。实际的拍摄顺序也从最容易成功的半身像开始，让人像摄影的第一张照片就成为可用的结果，紧张感自然下降。</p>
+          <div class="card-actions">
+            <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn copy-btn" data-copy="https://www.portrait-photography.example/#journal">复制链接</button>
+          </div>
+        </article>
+        <article class="article-card" data-article>
+          <span class="date">2026 年 10 月 12 日</span>
+          <h3>人像摄影后期该保留多少皮肤细节</h3>
+          <p>过度模糊的皮肤会让整张照片失去可信度。我们的人像摄影后期流程只处理临时瑕疵与色差，保留毛孔与细小绒毛，并单独调整阴影区域的肤色偏移。一组发布前后的对照可以看到，成片并未改变人物特征，却让面部过渡更干净。</p>
+          <div class="card-actions">
+            <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn copy-btn" data-copy="https://www.portrait-photography.example/#journal">复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="studio" class="section-alt" aria-labelledby="studio-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Studio</p>
+        <h2 id="studio-title">工作室环境与团队</h2>
+        <p>工作室位于上海市静安区延平路创意园，交通便利，周边有可步行到达的城市外景路线。我们相信稳定的环境本身就是人像摄影质量的一部分。</p>
+      </div>
+      <div class="info-grid">
+        <figure class="info-figure">
+          <img src="https://images.unsplash.com/photo-1554048612-b6a482bc67e5?auto=format&fit=crop&w=1100&q=70" alt="人像摄影工作室内部，大面积柔光设备与白色背景布" width="1100" height="756" loading="lazy">
+        </figure>
+        <div>
+          <h3>一个安静、可预期的工作场所</h3>
+          <p>棚内面积 120 平方米，配有可调节自然光窗景、白色与灰色背景布以及独立化妆区。人像摄影需要人物放松，所以房间的采光与温度我们都做了单独的设置。</p>
+          <ul class="info-list">
+            <li><strong>地址：</strong>上海市静安区延平路 128 号创意园 3 号楼 2 层</li>
+            <li><strong>开放时间：</strong>每日 09:00 — 20:00，周一闭棚整理</li>
+            <li><strong>预约电话：</strong>021-5888-0147（工作日 10:00 后接听）</li>
+            <li><strong>团队配置：</strong>3 位人像摄影师、2 位妆造师、1 位后期修图师</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">FAQ</p>
+        <h2 id="faq-title">人像摄影常见问题</h2>
+        <p>以下问题来自真实咨询的高频记录，若仍未解答你的疑惑，可以通过页面底部的订阅入口留下联系方式。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">人像摄影拍摄需要提前多久预约？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>常规档期建议提前两周预约，毕业季与节假日建议提前一个月。若时间紧张，可咨询是否有空档或加急精修服务，人像摄影成片最快可在拍摄后 72 小时交付。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">没有拍摄经验，需要提前练习表情吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不需要。摄影师会在拍摄前进行 10 分钟引导说明，配合自然的动作口令与实时回看，大多数客人在第二组镜头后就进入状态。人像摄影的引导是本工作室的固定环节。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">服装和妆造需要自己准备吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>套餐内包含基础妆造与服装建议，建议携带 2 至 3 套衣服以便搭配。若拍摄故事感强的人像摄影专题，我们可提供少量外套与配饰借用。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">成片可以用于社交平台或商业宣传吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>个人用途可直接使用，无额外费用。若用于商业宣传或品牌投放，需在预约时说明用途，我们会提供对应的授权说明，并保障人像摄影作品的署名与使用范围清晰。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">阴雨天还能拍外景人像摄影吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。阴天的散射光反而让人物面部过渡更柔和。若遇中到大雨，可免费改期一次，或调整为棚内拍摄并沿用原有人像摄影拍摄方案。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="subscribe" aria-labelledby="subscribe-title">
+    <div class="wrap">
+      <div class="newsletter">
+        <div>
+          <h2 id="subscribe-title">获取人像摄影档期与拍摄建议</h2>
+          <p>留下联系方式，我们会发送最近档期表、服装搭配清单与一份《人像摄影前期准备指南》。每两周更新一次，不做无关节目的推送。</p>
+        </div>
+        <form class="subscribe" id="subscribeForm" novalidate>
+          <label for="emailInput" style="position:absolute;left:-9999px">邮箱</label>
+          <input id="emailInput" type="email" name="email" placeholder="请输入你的邮箱地址" autocomplete="email" required>
+          <button class="btn btn-primary" type="submit">获取资料</button>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>人像摄影官网网站</h4>
+        <p>光影纪人像摄影工作室，专注自然人像摄影。我们提供个人写真、情侣肖像、家庭合影与企业形象照的拍摄服务，让人像摄影成为一件轻松且值得反复观看的事。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#works">人像摄影作品集</a></li>
+          <li><a href="#packages">拍摄套餐</a></li>
+          <li><a href="#process">拍摄流程</a></li>
+          <li><a href="#journal">人像专栏</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>拍摄服务</h4>
+        <ul>
+          <li><a href="#packages">个人写真拍摄</a></li>
+          <li><a href="#packages">情侣肖像预约</a></li>
+          <li><a href="#packages">家庭合影上门</a></li>
+          <li><a href="#packages">企业形象照</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li>电话：021-5888-0147</li>
+          <li>地址：上海市静安区延平路 128 号</li>
+          <li>时间：09:00 — 20:00</li>
+          <li>邮箱：hello@portrait-photography.example</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 人像摄影官网网站 · 光影纪人像摄影工作室</span>
+      <span>本站人像摄影作品均为工作室原创拍摄，转载请联系授权</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* nav active state on scroll */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav-link'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  function updateActive(){
+    var pos = window.scrollY + 140;
+    var current = null;
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= pos){ current = sec; }
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', current && a.getAttribute('href') === '#' + current.id);
+    });
+  }
+  window.addEventListener('scroll', updateActive, {passive:true});
+  updateActive();
+
+  /* gallery filter */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var figures = Array.prototype.slice.call(document.querySelectorAll('#gallery figure'));
+  var emptyNote = document.getElementById('emptyNote');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      var f = chip.getAttribute('data-filter');
+      chips.forEach(function(c){ c.setAttribute('aria-pressed', c === chip ? 'true' : 'false'); });
+      var visible = 0;
+      figures.forEach(function(fig){
+        var show = (f === 'all') || (fig.getAttribute('data-cat') === f);
+        fig.classList.toggle('hidden', !show);
+        if(show) visible++;
+      });
+      emptyNote.classList.toggle('hidden', visible > 0);
+      showToast('已筛选：' + chip.textContent.trim());
+    });
+  });
+
+  /* likes */
+  Array.prototype.slice.call(document.querySelectorAll('.like-btn')).forEach(function(btn){
+    var base = parseInt(btn.getAttribute('data-like'), 10);
+    var num = btn.querySelector('.num');
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var next = pressed ? base : base + 1;
+      btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      num.textContent = next;
+      btn.innerHTML = (pressed ? '♡ 喜欢 ' : '♥ 已喜欢 ') + '<span class="num">' + next + '</span>';
+      btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      showToast(pressed ? '已取消喜欢这张人像摄影作品' : '已喜欢这张人像摄影作品');
+    });
+  });
+
+  /* save */
+  Array.prototype.slice.call(document.querySelectorAll('.save-btn')).forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏到你的阅读清单' : '已取消收藏');
+    });
+  });
+
+  /* copy link */
+  Array.prototype.slice.call(document.querySelectorAll('.copy-btn')).forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var text = btn.getAttribute('data-copy') || location.href;
+      var done = function(){ btn.textContent = '已复制'; showToast('人像摄影专栏链接已复制'); setTimeout(function(){ btn.textContent = '复制链接'; }, 1800); };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(done).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = text; document.body.appendChild(ta); ta.select();
+        try{ document.execCommand('copy'); done(); }catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* faq */
+  Array.prototype.slice.call(document.querySelectorAll('.faq-item')).forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* subscribe form */
+  var form = document.getElementById('subscribeForm');
+  var email = document.getElementById('emailInput');
+  var msg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = email.value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)){
+      msg.textContent = '请填写有效的邮箱地址，我们会向你发送人像摄影档期资料。';
+      email.focus();
+      return;
+    }
+    msg.textContent = '提交成功，资料将在 10 分钟内发送至 ' + v + '。';
+    showToast('已提交，请查收人像摄影准备指南');
+    form.reset();
+  });
+
+  /* back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
